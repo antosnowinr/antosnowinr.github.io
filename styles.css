@@ -188,6 +188,14 @@ h1 span,
   font-size: 1.12rem;
 }
 
+.hero-quote {
+  max-width: 590px;
+  margin-bottom: 28px;
+  color: var(--accent);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
 .hero-actions {
   flex-wrap: wrap;
   gap: 12px;
